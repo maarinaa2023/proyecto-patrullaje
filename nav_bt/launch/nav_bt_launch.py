@@ -20,7 +20,7 @@ from launch_ros.actions import Node
 
 def generate_launch_description():
     pkg_dir = get_package_share_directory('nav_bt')
-    param_file = os.path.join(pkg_dir, 'config', 'zones_sim.yaml')
+    param_file = os.path.join(pkg_dir, 'config', 'zones.yaml')
 
     nav = Node(
         package='nav_bt',

@@ -103,8 +103,8 @@ std::string map_path = package_share_directory + "/maps/aws_lab.pgm";
 // Leer el mapa
 cv::Mat map_image = cv::imread(map_path, cv::IMREAD_GRAYSCALE);
   double map_resolution = 0.05;  // cambiar según tu mapa.yaml
-  double origin_x = -9.62;       // cambiar según tu mapa.yaml
-  double origin_y = -5.83;
+  double origin_x = -41.2;       // cambiar según tu mapa.yaml
+  double origin_y = -44.8;
 
   if (map_image.empty())
   {
